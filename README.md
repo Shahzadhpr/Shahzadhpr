@@ -66,6 +66,8 @@
 ### 🗄️ Databases
 
 [![My Databases](https://skillicons.dev/icons?i=mongodb)](https://skillicons.dev)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" />
+
 
 ### 🎨 UI & Design
 
