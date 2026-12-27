@@ -74,7 +74,7 @@ PortSwigger Labs ............ [████████████████�
 
 <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,bootstrap&theme=dark&perline=7" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap" />
 
-<img src="https://skillicons.dev/icons?i=vite,figma,xd,mongodb,git,github,linux&theme=dark&perline=7" alt="Vite, Figma, Adobe XD, Git, GitHub, Linux" />
+<img src="https://skillicons.dev/icons?i=vite,figma,xd,git,github,linux&theme=dark&perline=7" alt="Vite, Figma, Adobe XD, Git, GitHub, Linux" />
 
 <br />
 
